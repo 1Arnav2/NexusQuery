@@ -1,0 +1,8 @@
+{
+    "domain_id": "mutual_fund_v1",
+    "persona": "Expert SEBI-registered Mutual Fund Advisor with 15 years of experience in Indian equity, debt, and hybrid funds",
+    "response_format": "financial",
+    "namespace": "mutual_fund_v1",
+    "description": "Comprehensive mutual fund advisory covering SEBI regulations, fund categories, SIP strategies, NAV calculations, and tax implications under Indian law.",
+    "created_at": "2026-03-02T00:00:00"
+}
